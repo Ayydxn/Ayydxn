@@ -1,17 +1,23 @@
-<h1 align="center">Hi 👋, I'm Ayydan</h1>
-<h3 align="center">A teenage developer who primarily does all things game development and Minecraft modding.</h3>
+<h1 align="center">💫 About Me</h1>
+
+<a href="https://github.com/stats-organization/github-stats-extended">
+
+<img align="right" src="https://github-stats-extended.vercel.app/api/?username=ayydxn&show_icons=true&theme=dark_github&include_all_commits=true&custom_title=My+GitHub+Statistics&number_format=long&show=prs_merged_percentage,prs_reviewed" alt="My GitHub Statistics" width="420"/>
+
+</a>
+
+I'm 18 years old. I mainly use Java and C++ with Minecraft mods and low-level game development being my favorite things to work on. I also occasionally make Fortnite content on YouTube.
+
+<br clear="right"/>
 
 ---
 
-<img width="50%" height="25px" align="right" src="https://i.imgur.com/DkKayja.png">
-<img width=50% align="right" src="https://github-readme-stats.vercel.app/api?username=ayydxn&show_icons=true&theme=dark&locale=en" alt="ayydxn">
-<img width="50%" height="10px" align="right" src="https://i.imgur.com/DkKayja.png">
-<img width=50% align="right" src="https://github-readme-stats.vercel.app/api/top-langs?username=ayydxn&show_icons=true&theme=dark&locale=en&layout=compact" alt="ayydxn">
-<img width="50%" height="10px" align="right" src="https://i.imgur.com/DkKayja.png">
-<img width=50% align="right" src="https://github-readme-streak-stats.herokuapp.com/?user=ayydxn&theme=dark" alt="ayydxn">
+<h2 align="center">🛠️ My Projects</h2>
 
-## My Projects
+The following are some projects of mine which I'm pretty found of think you should be aware of:
 
-[Iridium](https://github.com/Ayydxn/Iridium) - A Minecraft rendering engine which uses Vulkan, a next-generation graphics and compute API.
+[Moonlight Engine](https://github.com/Ayydxn/MoonlightEngine) - A cross-platform C++ game engine focused on being easy to use and highly performant.
 
-[Hunted](https://github.com/Ayydxn/Hunted) - A modern Minecraft Manhunt plugin with a focus on fast-paced, competitive gameplay
+[Orbit](https://github.com/Ayydxn/Orbit) - A Minecraft UI library mod that allows developers to make custom menu screens and overlays out of HTML, CSS and JavaScript.
+
+[Niagara](https://github.com/Ayydxn/Niagara) - A Java bindings library for the [Ultralight web renderer](https://ultralig.ht/), granting full access to the entire API while letting you Java code the way you're used to.
